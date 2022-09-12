@@ -45,7 +45,7 @@
   <td valign="top" width="33%">
     
 <div align="center">
-  <a href="https://flask-inspektlabs.herokuapp.com/">Simple Flask app to upload and show images and authentication using JWT</a>
+  <a href="https://flask-inspektlabs.herokuapp.com/"><p>Simple Flask app to upload and show images and authentication using JWT</p></a>
   </div>
   <div align="center">
   <a href="https://adhya.herokuapp.com/">Django Rest Framework #TODO</a>
