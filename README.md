@@ -14,13 +14,49 @@
   
 
 <br/>  
-## My Projects from most recent
-<table><tr><td valign="top" width="33%">
+## My Projects
+<p>From most Recent</p>
+<table>
+  <tr>
+  <td valign="top" width="33%">
 <div align="center">
   <a href="https://patel-world.github.io/estatery/">Real State React</a>
   </div>
+  <div align="center">
+  <a href="https://react-task-analystt.herokuapp.com/">React#1</a>
+  </div>
+  <div align="center">
+  <a href="https://react-task-articuno.herokuapp.com/">React #Payment Page</a>
+  </div>
+    <div align="center">
+  <a href="https://xelp-task.herokuapp.com/">React #Login using JWT</a>
+  </div>
+  <div align="center">
+  <a href="https://onito.herokuapp.com/">React #formik</a>
+  </div>
   </td>
-</tr></table></br>
+</tr>
+<tr>
+  <th>Python</th>
+  <td valign="top" width="33%">
+<div align="center">
+  <a href="https://flask-inspektlabs.herokuapp.com/">Simple Flask app to upload and show images and authentication using JWT</a>
+  </div>
+  <div align="center">
+  <a href="https://adhya.herokuapp.com/">Django Rest Framework #TODO</a>
+  </div>
+  <div align="center">
+  <a href="https://intx.herokuapp.com/">Django #Simple landing Page with SMTP</a>
+  </div>
+  <div align="center">
+  <a href="https://adhyapna.com/dashboard/">Django #Full functioning system to conduct quizzes</a>
+  </div>
+    <div align="center">
+  <a href="https://adhyapna.com/marking/">Django #marking system for quizzes</a>
+  </div>
+  </td>
+</tr>
+</table></br>
 
 ## My Skill Set  
 <table><tr><td valign="top" width="33%">
