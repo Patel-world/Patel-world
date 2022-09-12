@@ -17,10 +17,11 @@
 ## My Projects
 <p>From most Recent</p>
 <table>
+  <tr><th>React</th></tr>
   <tr>
     
   <td valign="top" width="33%">
-    <th>React</th>
+    
 <div align="center">
   <a href="https://patel-world.github.io/estatery/">Real State React</a>
   </div>
@@ -38,10 +39,11 @@
   </div>
   </td>
 </tr>
+  <tr><th>Python</th></tr>
 <tr>
   
   <td valign="top" width="33%">
-    <th>Python</th>
+    
 <div align="center">
   <a href="https://flask-inspektlabs.herokuapp.com/">Simple Flask app to upload and show images and authentication using JWT</a>
   </div>
