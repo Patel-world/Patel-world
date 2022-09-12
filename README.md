@@ -23,19 +23,19 @@
   <td valign="top" width="33%">
     
 <div align="center">
-  <a href="https://patel-world.github.io/estatery/">Real State React</a>
+  <a href="https://patel-world.github.io/estatery/" target="_blank">Real State React</a>
   </div>
   <div align="center">
-  <a href="https://react-task-analystt.herokuapp.com/">React#1</a>
+  <a href="https://react-task-analystt.herokuapp.com/" target="_blank">React#1</a>
   </div>
   <div align="center">
-  <a href="https://react-task-articuno.herokuapp.com/">React #Payment Page</a>
+  <a href="https://react-task-articuno.herokuapp.com/" target="_blank">React #Payment Page</a>
   </div>
     <div align="center">
-  <a href="https://xelp-task.herokuapp.com/">React #Login using JWT</a>
+  <a href="https://xelp-task.herokuapp.com/" target="_blank">React #Login using JWT</a>
   </div>
   <div align="center">
-  <a href="https://onito.herokuapp.com/">React #formik</a>
+  <a href="https://onito.herokuapp.com/" target="_blank">React #formik</a>
   </div>
   </td>
 </tr>
@@ -45,19 +45,19 @@
   <td valign="top" width="33%">
     
 <div align="center">
-  <a href="https://flask-inspektlabs.herokuapp.com/"><p>Simple Flask app to upload and show images and authentication using JWT</p></a>
+  <a href="https://flask-inspektlabs.herokuapp.com/" target="_blank"><p>Simple Flask app to upload and show images and authentication using JWT</p></a>
   </div>
   <div align="center">
-  <a href="https://adhya.herokuapp.com/">Django Rest Framework #TODO</a>
+  <a href="https://adhya.herokuapp.com/" target="_blank">Django Rest Framework #TODO</a>
   </div>
   <div align="center">
-  <a href="https://intx.herokuapp.com/">Django #Simple landing Page with SMTP</a>
+  <a href="https://intx.herokuapp.com/" target="_blank">Django #Simple landing Page with SMTP</a>
   </div>
   <div align="center">
-  <a href="https://adhyapna.com/dashboard/">Django #Full functioning system to conduct quizzes</a>
+  <a href="https://adhyapna.com/dashboard/" target="_blank">Django #Full functioning system to conduct quizzes</a>
   </div>
     <div align="center">
-  <a href="https://adhyapna.com/marking/">Django #marking system for quizzes</a>
+  <a href="https://adhyapna.com/marking/" target="_blank">Django #marking system for quizzes</a>
   </div>
   </td>
 </tr>
