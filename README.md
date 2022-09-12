@@ -18,6 +18,10 @@
 <table><tr><td valign="top" width="33%">
 <div align="center">
   <a href="https://patel-world.github.io/estatery/">Real State React</a>
+  </div>
+
+</td><td valign="top" width="33%">  
+
 ## My Skill Set  
 <table><tr><td valign="top" width="33%">
 
