@@ -1,155 +1,54 @@
-<div align="center">
-<img src="https://media-exp1.licdn.com/dms/image/C4D16AQFzlo9Crw9vIg/profile-displaybackgroundimage-shrink_350_1400/0/1653455523680?e=1668643200&v=beta&t=NCNdvLypoiK1mGRm_3zjD6tHsEpl8sTD2iIU29KWj1I" align="center" style="width: 100%" />
-</div>  
-  
+<h1 align="center">Pankaj Kumar Verma</h1>
+<p align="center">Fullstack Software Engineer &nbsp;·&nbsp; Varanasi, India</p>
 
-### <div align="center">Pankaj Kumar Verma 👨‍💻
-</div>  
-  
+<p align="center">
+  <a href="https://linkedin.com/in/pankaj-kumar-verma-428a8a202">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:patel.dp2024@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
-<div align="center">a full-time full-stack freelance developer  </div>  
-  
+---
 
-<div align="center">I’m currently learning React and Rest APIs</div>  
-  
+I build products end to end — React Native apps, multi-tenant web platforms, and the Node.js and Python
+services behind them. Four years in, most of my work has been taking things from an empty repository to a
+live release: designing the data model, shipping the API, building the client, and owning the deploy.
 
-<br/>  
-## My Projects
-<p>From most Recent</p>
-<table>
-  <tr><th>React</th></tr>
-  <tr>
-    
-  <td valign="top" width="33%">
-    
-<div align="center">
-  <a href="https://patel-world.github.io/estatery/" target="_blank">Real State React</a>
-  </div>
-  <div align="center">
-  <a href="https://react-task-analystt.herokuapp.com/" target="_blank">React#1</a>
-  </div>
-  <div align="center">
-  <a href="https://react-task-articuno.herokuapp.com/" target="_blank">React #Payment Page</a>
-  </div>
-    <div align="center">
-  <a href="https://xelp-task.herokuapp.com/" target="_blank">React #Login using JWT</a>
-  </div>
-  <div align="center">
-  <a href="https://onito.herokuapp.com/" target="_blank">React #formik</a>
-  </div>
-  </td>
-</tr>
-  <tr><th>Python</th></tr>
-<tr>
-  
-  <td valign="top" width="33%">
-    
-<div align="center">
-  <a href="https://flask-inspektlabs.herokuapp.com/" target="_blank"><p>Simple Flask app to upload and show images and authentication using JWT</p></a>
-  </div>
-  <div align="center">
-  <a href="https://adhya.herokuapp.com/" target="_blank">Django Rest Framework #TODO</a>
-  </div>
-  <div align="center">
-  <a href="https://intx.herokuapp.com/" target="_blank">Django #Simple landing Page with SMTP</a>
-  </div>
-  <div align="center">
-  <a href="https://adhyapna.com/dashboard/" target="_blank">Django #Full functioning system to conduct quizzes</a>
-  </div>
-    <div align="center">
-  <a href="https://adhyapna.com/marking/" target="_blank">Django #marking system for quizzes</a>
-  </div>
-  </td>
-</tr>
-</table></br>
+### What I'm working on
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+**Recco Aura** — a professional networking and hiring platform, across mobile, web and API.
 
+- **Payments** — a coach marketplace on Stripe Connect. Self-service onboarding, destination charges that
+  split a platform fee, and fulfilment driven by signature-verified webhooks rather than the client redirect.
+- **AI** — an OpenAI ReAct engine for résumé and LinkedIn enrichment, a Gemini worker that analyses video
+  pitches, and a vector-indexing worker powering semantic candidate search.
+- **Security** — an ownership-enforcement pass closing IDOR gaps across six subsystems, plus Turnstile
+  on OTP flows.
+- **Mobile** — iOS and Android releases: Android 15 targeting, the system photo picker for Play compliance,
+  vision-camera and New Architecture migrations.
 
+### Tech I reach for
 
-### Frameworks  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://www.djangoproject.com/" target="_blank"><img style="margin: 10px" src="https://static.djangoproject.com/img/logos/django-logo-negative.png" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.django-rest-framework.org/" target="_blank"><img style="margin: 10px" src="https://www.django-rest-framework.org/img/logo.png" alt="CSS3" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-</div>
+```
+TypeScript · JavaScript · Python
+React · Next.js · React Native · Astro
+Node.js · Flask · MongoDB · Redis
+Stripe · OpenAI · Gemini · vector search
+Docker · Terraform · GitHub Actions
+```
 
-</td><td valign="top" width="33%">
+### Open source
 
+- **[automated-ai-code-review](https://github.com/Patel-world/automated-ai-code-review)** — a GitHub Action
+  that runs AI-assisted review on pull requests.
+- **[html_to_quill_delta](https://github.com/Patel-world/html_to_quill_delta)** — a Python library converting
+  HTML into Quill Delta rich-text format.
+- Upstream fixes to React Native libraries in production use — `react-native-fast-image`,
+  `react-native-video`, `react-native-image-picker`, `rollbar-react-native`.
 
+### Elsewhere
 
-### Languages  
-<div align="center"> 
-  <a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a> 
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-
- 
-
-
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
-<div align="center">
-<a href="https://linkedin.com/in/pankaj-kumar-verma-428a8a202/" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/pankaj.kumarverma.1238/" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://github.com/patel-world" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/patel_insta01" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=patel-world&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-
-## Recent Blog Posts  
-  
-
-<br/>  
-
-  
-
-<br/>  
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=patel-world&&style=flat-square" align="center" />
-</div>  
-  
-
-<br/>  
-
-
-<br />
-
-----
+Most of what I build is in private repositories, so the graph below is only part of the picture.
+Happy to walk through the architecture of any of it — [get in touch](mailto:patel.dp2024@gmail.com).
