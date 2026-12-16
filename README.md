@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:A855F7&height=180&section=header&text=Pankaj%20Kumar%20Verma&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20and%20Mobile%20Software%20Engineer&descAlignY=56&descSize=18&animation=fadeIn" alt="Pankaj Kumar Verma, Full-stack & Mobile Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:DC2626&height=180&section=header&text=Pankaj%20Kumar%20Verma&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20and%20Mobile%20Software%20Engineer&descAlignY=56&descSize=18&animation=fadeIn" alt="Pankaj Kumar Verma, Full-stack & Mobile Software Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=520&lines=4+years+%C2%B7+8+products+%C2%B7+390%2B+merged+PRs;React+Native+%C2%B7+Node.js+%C2%B7+Python;Shipping+production+GenAI+features;Contributing+to+Rust+open+source" alt="4 years, 8 products, 390+ merged PRs" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=EA580C&center=true&vCenter=true&width=520&lines=4+years+%C2%B7+8+products+%C2%B7+390%2B+merged+PRs;React+Native+%C2%B7+Node.js+%C2%B7+Python;Shipping+production+GenAI+features;Contributing+to+Rust+open+source" alt="4 years, 8 products, 390+ merged PRs" />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/pankaj-kumar-verma-428a8a202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:patel.dp2024@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open_to_work-immediate_joiner-A855F7?style=flat-square" alt="Open to work, immediate joiner" />
+  <img src="https://img.shields.io/badge/Open_to_work-immediate_joiner-EA580C?style=flat-square" alt="Open to work, immediate joiner" />
 </p>
 
 ## About me
@@ -65,11 +65,11 @@
 ## GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Patel-world&theme=transparent&hide_border=true&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&currStreakNum=A855F7&sideNums=A855F7&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Patel-world&theme=transparent&hide_border=true&ring=EA580C&fire=EA580C&currStreakLabel=EA580C&currStreakNum=EA580C&sideNums=EA580C&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
 </p>
 
 <p align="center"><sub>🎓 B.Tech CSE, BBDNIIT Lucknow · Triplebyte Certified Engineer · Most of my work lives in private repos</sub></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:A855F7&height=90&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:DC2626&height=90&section=footer" alt="" />
 </p>
