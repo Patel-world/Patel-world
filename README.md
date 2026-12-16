@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Pankaj Kumar Verma, Full-stack and Mobile Software Engineer" />
+  <img src="assets/header-anime.svg" width="100%" alt="Not the main character yet. Writing the arc that makes me one." />
 </p>
 
 <p align="center">
