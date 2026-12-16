@@ -3,13 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=EA580C&center=true&vCenter=true&width=520&lines=Building+from+idea+to+shipped+release;Production+GenAI+%C2%B7+Payments+%C2%B7+Mobile;Contributing+to+Rust+open+source;Open+to+work+%E2%80%94+immediate+joiner" alt="4 years, 8 products, 390+ merged PRs" />
-</p>
-
-<p align="center">
   <a href="https://linkedin.com/in/pankaj-kumar-verma-428a8a202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:patel.dp2024@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open_to_work-immediate_joiner-EA580C?style=flat-square" alt="Open to work, immediate joiner" />
+  <img src="https://img.shields.io/badge/Open_to_work-immediate_joiner-0E7490?style=flat-square" alt="Open to work, immediate joiner" />
 </p>
 
 ## About me
@@ -65,7 +61,7 @@
 ## GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Patel-world&theme=transparent&hide_border=true&ring=EA580C&fire=EA580C&currStreakLabel=EA580C&currStreakNum=EA580C&sideNums=EA580C&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Patel-world&theme=transparent&hide_border=true&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&currStreakNum=F59E0B&sideNums=22D3EE&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
 </p>
 
 <p align="center"><sub>🎓 B.Tech CSE, BBDNIIT Lucknow · Triplebyte Certified Engineer · Most of my work lives in private repos</sub></p>
