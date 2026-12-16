@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Pankaj 👋</h1>
-<p align="center"><b>Full-stack &amp; Mobile Software Engineer</b> · React Native · Node.js · Python · GenAI</p>
+<p align="center"><b>Full-stack &amp; Mobile Software Engineer</b> · React Native · Node.js · Python · Rust · GenAI</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/pankaj-kumar-verma-428a8a202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,19 +15,37 @@
 - 🤖 Built production **GenAI**: a ReAct agent with Langfuse, semantic search on OpenAI embeddings + MongoDB Atlas Vector Search, LLM job-match scoring and Gemini video analysis
 - 💳 Designed a **Stripe Connect** marketplace driven by signature-verified webhooks, and led an **IDOR security hardening** pass
 - 📱 Own React Native apps from upgrade to store release (New Architecture, JSI, Kotlin, Fastlane CI/CD)
+- 🦀 Now contributing to open-source **Rust** frameworks for native mobile and server-rendered React
 - 🔭 **Open to full-stack, mobile and AI engineering roles**, remote or on-site
+
+### 🆕 Recent open-source contributions
+
+**[Nilk](https://github.com/Nilk-Framework/nilk)**: a Rust mobile UI framework that renders real native widgets (UIKit on iOS, Android Views)
+
+- [cargo-nilk: enable AndroidX when an app's plugins have dependencies](https://github.com/Nilk-Framework/nilk/pull/217) ✅
+- [MockPlatform::hold: keep plugin calls pending to test loading states](https://github.com/Nilk-Framework/nilk/pull/172) ✅
+- [Rewrite the navigation docs for native navigation](https://github.com/Nilk-Framework/nilk/pull/160) ✅
+- [Hot reload: fix the Clippy failure that broke CI on main](https://github.com/Nilk-Framework/nilk/pull/156) ✅
+- [Rebuild the notes example on native navigation](https://github.com/Nilk-Framework/nilk/pull/155) ✅
+- [Android: navigation views follow dark mode](https://github.com/Nilk-Framework/nilk/pull/149) ✅
+
+**[RustJX](https://github.com/RustJX/rustjx)**: a Rust framework for server-rendered React, deployed as a single executable
+
+- [perf(ssr): pump V8 foreground tasks after each render](https://github.com/RustJX/rustjx/pull/62) ✅
+
+<sub>✅ merged · More in review: a battery plugin example and a Windows path fix for Nilk, and a README for RustJX's hybrid example.</sub>
 
 ### Tech I reach for
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,swift,cpp,react,nextjs,astro,tailwind,nodejs,express,fastapi,flask&perline=14" alt="Languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,rust,kotlin,swift,cpp,react,nextjs,astro,tailwind,nodejs,express,fastapi,flask&perline=15" alt="Languages and frameworks" />
   <br />
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,supabase,aws,docker,kubernetes,githubactions,cloudflare,firebase,git&perline=14" alt="Data, cloud and tools" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,supabase,aws,docker,kubernetes,githubactions,cloudflare,firebase,git&perline=15" alt="Data, cloud and tools" />
 </p>
 
 <sub>Also: React Native · Expo · BullMQ · Celery · OpenAI · Gemini · RAG · Langfuse · Stripe · Twilio · WhatsApp Cloud API</sub>
 
-### Open source
+### My open-source projects
 
 <p>
   <a href="https://github.com/Patel-world/react-native-durable-queue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=react-native-durable-queue&hide_border=true" alt="react-native-durable-queue" /></a>
