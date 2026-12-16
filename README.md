@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-anime.svg" width="100%" alt="Not the main character yet. Writing the arc that makes me one." />
+  <img src="assets/header-anime.svg?v=3" width="100%" alt="Not the main character yet. Writing the arc that makes me one." />
 </p>
 
 <p align="center">
