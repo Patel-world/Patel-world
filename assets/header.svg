@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Pankaj Kumar Verma, Full-stack and Mobile Software Engineer">
+  <title>Pankaj Kumar Verma, Full-stack &amp; Mobile Software Engineer</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="gv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F14"/>
+      <stop offset="0.6" stop-color="#11141A"/>
+      <stop offset="1" stop-color="#1C130F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/>
+    </marker>
+    <clipPath id="card"><rect width="1200" height="340" rx="18"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace; }
+      .flow { stroke-dasharray: 6 6; animation: flow 1.2s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -24; } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .d1 { animation-delay: 0s; } .d2 { animation-delay: .3s; } .d3 { animation-delay: .6s; }
+      .d4 { animation-delay: .9s; } .d5 { animation-delay: 1.2s; } .d6 { animation-delay: 1.5s; }
+      @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+      .bit { animation: blink 3s steps(1) infinite; }
+      .b2 { animation-delay: .5s; } .b3 { animation-delay: 1s; } .b4 { animation-delay: 1.5s; } .b5 { animation-delay: 2s; }
+      @keyframes blink { 0%,100% { fill-opacity: .9; } 50% { fill-opacity: .15; } }
+      .caret { animation: caret 1s steps(1) infinite; }
+      @keyframes caret { 50% { opacity: 0; } }
+      .spin { animation: spin 60s linear infinite; transform-origin: 985px 170px; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <!-- background -->
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <rect width="1200" height="340" fill="url(#glow)"/>
+
+    <!-- faint geometry -->
+    <g class="spin" fill="none" stroke="#F59E0B" stroke-opacity="0.07" stroke-width="1.5">
+      <polygon points="985,-20 1150,75 1150,265 985,360 820,265 820,75"/>
+      <polygon points="985,30 1107,100 1107,240 985,310 863,240 863,100"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+      <line x1="560" y1="340" x2="760" y2="0"/>
+      <line x1="600" y1="340" x2="800" y2="0"/>
+    </g>
+    <polygon points="0,340 0,250 90,340" fill="url(#g)" fill-opacity="0.12"/>
+
+    <!-- left: identity -->
+    <text x="64" y="92" class="mono" font-size="16" fill="#8B949E">~/pankaj <tspan fill="#F59E0B">$</tspan> whoami<tspan class="caret" fill="#F59E0B"> ▍</tspan></text>
+    <text x="62" y="152" class="sans" font-size="54" font-weight="700" fill="#F0F6FC">Pankaj Kumar Verma</text>
+    <text x="64" y="194" class="sans" font-size="23" font-weight="600" fill="url(#g)">Full-stack &amp; Mobile Software Engineer</text>
+    <text x="64" y="236" class="mono" font-size="16" fill="#C9D1D9">React Native · Node.js · Python · Rust · GenAI</text>
+    <g transform="translate(64,262)">
+      <rect width="330" height="32" rx="16" fill="#F59E0B" fill-opacity="0.08" stroke="url(#g)" stroke-opacity="0.6"/>
+      <text x="165" y="21" text-anchor="middle" class="mono" font-size="14" fill="#F5B041">4 yrs · 8 products · 390+ merged PRs</text>
+    </g>
+
+    <!-- right: compiler pipeline -->
+    <!-- stage 1: source -->
+    <g transform="translate(640,112)">
+      <rect width="96" height="118" rx="10" fill="#0D1117" stroke="url(#gv)" stroke-width="2"/>
+      <circle cx="14" cy="13" r="3" fill="#DC2626" fill-opacity="0.8"/>
+      <circle cx="25" cy="13" r="3" fill="#F59E0B" fill-opacity="0.8"/>
+      <circle cx="36" cy="13" r="3" fill="#8B949E" fill-opacity="0.6"/>
+      <rect x="12" y="30" width="46" height="6" rx="3" fill="#F59E0B" fill-opacity="0.85"/>
+      <rect x="22" y="44" width="58" height="6" rx="3" fill="#C9D1D9" fill-opacity="0.35"/>
+      <rect x="22" y="58" width="38" height="6" rx="3" fill="#C9D1D9" fill-opacity="0.35"/>
+      <rect x="32" y="72" width="44" height="6" rx="3" fill="#DC2626" fill-opacity="0.7"/>
+      <rect x="22" y="86" width="52" height="6" rx="3" fill="#C9D1D9" fill-opacity="0.35"/>
+      <rect x="12" y="100" width="18" height="6" rx="3" fill="#F59E0B" fill-opacity="0.85"/>
+    </g>
+
+    <line x1="742" y1="171" x2="782" y2="171" stroke="#F59E0B" stroke-width="2" class="flow" marker-end="url(#arrow)"/>
+
+    <!-- stage 2: tokens -->
+    <g transform="translate(830,171)">
+      <rect x="-38" y="-38" width="76" height="76" rx="8" transform="rotate(45)" fill="#0D1117" stroke="url(#gv)" stroke-width="2"/>
+      <rect x="-24" y="-24" width="20" height="20" rx="4" fill="#F59E0B" class="pulse d1"/>
+      <rect x="4" y="-24" width="20" height="20" rx="4" fill="#C9D1D9" fill-opacity="0.45" class="pulse d2"/>
+      <rect x="-24" y="4" width="20" height="20" rx="4" fill="#C9D1D9" fill-opacity="0.45" class="pulse d3"/>
+      <rect x="4" y="4" width="20" height="20" rx="4" fill="#DC2626" class="pulse d4"/>
+    </g>
+
+    <line x1="884" y1="171" x2="922" y2="171" stroke="#F59E0B" stroke-width="2" class="flow" marker-end="url(#arrow)"/>
+
+    <!-- stage 3: syntax tree -->
+    <g stroke="url(#gv)" stroke-width="2" fill="none" stroke-opacity="0.9">
+      <line x1="985" y1="110" x2="955" y2="168"/>
+      <line x1="985" y1="110" x2="1015" y2="168"/>
+      <line x1="955" y1="168" x2="937" y2="228"/>
+      <line x1="955" y1="168" x2="973" y2="228"/>
+      <line x1="1015" y1="168" x2="1033" y2="228"/>
+    </g>
+    <circle cx="985" cy="110" r="14" fill="url(#g)" class="pulse d1"/>
+    <circle cx="955" cy="168" r="11" fill="#0D1117" stroke="#F59E0B" stroke-width="2.5" class="pulse d2"/>
+    <circle cx="1015" cy="168" r="11" fill="#0D1117" stroke="#DC2626" stroke-width="2.5" class="pulse d3"/>
+    <circle cx="937" cy="228" r="8" fill="#F59E0B" fill-opacity="0.85" class="pulse d4"/>
+    <circle cx="973" cy="228" r="8" fill="#C9D1D9" fill-opacity="0.5" class="pulse d5"/>
+    <circle cx="1033" cy="228" r="8" fill="#DC2626" fill-opacity="0.85" class="pulse d6"/>
+
+    <line x1="1050" y1="171" x2="1076" y2="171" stroke="#F59E0B" stroke-width="2" class="flow" marker-end="url(#arrow)"/>
+
+    <!-- stage 4: machine code chip -->
+    <g transform="translate(1088,136)">
+      <g stroke="#8B949E" stroke-opacity="0.7" stroke-width="2">
+        <line x1="16" y1="-8" x2="16" y2="0"/><line x1="35" y1="-8" x2="35" y2="0"/><line x1="54" y1="-8" x2="54" y2="0"/>
+        <line x1="16" y1="70" x2="16" y2="78"/><line x1="35" y1="70" x2="35" y2="78"/><line x1="54" y1="70" x2="54" y2="78"/>
+        <line x1="70" y1="16" x2="78" y2="16"/><line x1="70" y1="35" x2="78" y2="35"/><line x1="70" y1="54" x2="78" y2="54"/>
+      </g>
+      <rect width="70" height="70" rx="8" fill="#0D1117" stroke="url(#gv)" stroke-width="2"/>
+      <g>
+        <rect x="11" y="11" width="10" height="10" rx="2" fill="#F59E0B" class="bit"/>
+        <rect x="25" y="11" width="10" height="10" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="39" y="11" width="10" height="10" rx="2" fill="#DC2626" class="bit b3"/>
+        <rect x="53" y="11" width="6" height="10" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="11" y="25" width="10" height="10" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="25" y="25" width="10" height="10" rx="2" fill="#F59E0B" class="bit b2"/>
+        <rect x="39" y="25" width="10" height="10" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="53" y="25" width="6" height="10" rx="2" fill="#F59E0B" class="bit b4"/>
+        <rect x="11" y="39" width="10" height="10" rx="2" fill="#DC2626" class="bit b5"/>
+        <rect x="25" y="39" width="10" height="10" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="39" y="39" width="10" height="10" rx="2" fill="#F59E0B" class="bit b2"/>
+        <rect x="53" y="39" width="6" height="10" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="11" y="53" width="10" height="6" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="25" y="53" width="10" height="6" rx="2" fill="#DC2626" class="bit b4"/>
+        <rect x="39" y="53" width="10" height="6" rx="2" fill="#C9D1D9" fill-opacity="0.2"/>
+        <rect x="53" y="53" width="6" height="6" rx="2" fill="#F59E0B" class="bit"/>
+      </g>
+    </g>
+
+    <!-- stage labels -->
+    <g class="mono" font-size="13" fill="#8B949E" text-anchor="middle">
+      <text x="688" y="262">source</text>
+      <text x="830" y="262">lex</text>
+      <text x="985" y="262">parse</text>
+      <text x="1123" y="262">emit</text>
+    </g>
+    <text x="905" y="300" class="mono" font-size="12" fill="#F59E0B" fill-opacity="0.55" text-anchor="middle">idea → code → shipped</text>
+
+    <!-- bottom accent -->
+    <rect x="0" y="334" width="1200" height="6" fill="url(#g)"/>
+  </g>
+</svg>
