@@ -54,9 +54,9 @@
 ### 📦 My open-source projects
 
 <p>
-  <a href="https://github.com/Patel-world/react-native-durable-queue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=react-native-durable-queue&hide_border=true" alt="react-native-durable-queue" /></a>
-  <a href="https://github.com/Patel-world/automated-ai-code-review"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=automated-ai-code-review&hide_border=true" alt="automated-ai-code-review" /></a>
-  <a href="https://github.com/Patel-world/html_to_quill_delta"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=html_to_quill_delta&hide_border=true" alt="html_to_quill_delta" /></a>
+  <a href="https://github.com/Patel-world/react-native-durable-queue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=react-native-durable-queue&hide_border=true&theme=transparent&title_color=A855F7&icon_color=A855F7" alt="react-native-durable-queue" /></a>
+  <a href="https://github.com/Patel-world/automated-ai-code-review"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=automated-ai-code-review&hide_border=true&theme=transparent&title_color=A855F7&icon_color=A855F7" alt="automated-ai-code-review" /></a>
+  <a href="https://github.com/Patel-world/html_to_quill_delta"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=html_to_quill_delta&hide_border=true&theme=transparent&title_color=A855F7&icon_color=A855F7" alt="html_to_quill_delta" /></a>
 </p>
 
 Plus upstream fixes to react-native-fast-image, react-native-video, react-native-image-picker and rollbar-react-native.
@@ -93,12 +93,12 @@ Plus upstream fixes to react-native-fast-image, react-native-video, react-native
 ### 📈 GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Patel-world&theme=tokyonight&hide_border=true&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Patel-world&theme=transparent&hide_border=true&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&currStreakNum=A855F7&sideNums=A855F7&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
 </p>
 
 ---
 
-<sub>🎓 B.Tech CSE, BBDNIIT Lucknow (8.04 CGPA) · Triplebyte Certified Engineer · Most of my work lives in private repos, so the graph below is only part of the picture. Happy to walk through any of it.</sub>
+<sub>🎓 B.Tech CSE, BBDNIIT Lucknow (8.04 CGPA) · Triplebyte Certified Engineer · Most of my work lives in private repos, so the public graph is only part of the picture. Happy to walk through any of it.</sub>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:A855F7&height=100&section=footer" alt="" />
