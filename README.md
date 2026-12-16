@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:DC2626&height=180&section=header&text=Pankaj%20Kumar%20Verma&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20and%20Mobile%20Software%20Engineer&descAlignY=56&descSize=18&animation=fadeIn" alt="Pankaj Kumar Verma, Full-stack & Mobile Software Engineer" />
+  <img src="assets/header.svg" width="100%" alt="Pankaj Kumar Verma, Full-stack and Mobile Software Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=EA580C&center=true&vCenter=true&width=520&lines=4+years+%C2%B7+8+products+%C2%B7+390%2B+merged+PRs;React+Native+%C2%B7+Node.js+%C2%B7+Python;Shipping+production+GenAI+features;Contributing+to+Rust+open+source" alt="4 years, 8 products, 390+ merged PRs" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=EA580C&center=true&vCenter=true&width=520&lines=Building+from+idea+to+shipped+release;Production+GenAI+%C2%B7+Payments+%C2%B7+Mobile;Contributing+to+Rust+open+source;Open+to+work+%E2%80%94+immediate+joiner" alt="4 years, 8 products, 390+ merged PRs" />
 </p>
 
 <p align="center">
@@ -69,7 +69,3 @@
 </p>
 
 <p align="center"><sub>🎓 B.Tech CSE, BBDNIIT Lucknow · Triplebyte Certified Engineer · Most of my work lives in private repos</sub></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:DC2626&height=90&section=footer" alt="" />
-</p>
