@@ -1,15 +1,21 @@
-<h1 align="center">Hi, I'm Pankaj 👋</h1>
-<p align="center"><b>Full-stack &amp; Mobile Software Engineer</b> · React Native · Node.js · Python · Rust · GenAI</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:A855F7&height=200&section=header&text=Pankaj%20Kumar%20Verma&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20%C2%B7%20Mobile%20%C2%B7%20GenAI%20%C2%B7%20Rust&descAlignY=58&descSize=18&animation=fadeIn" alt="Pankaj Kumar Verma" />
+</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/pankaj-kumar-verma-428a8a202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:patel.dp2024@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open_to_work-Immediate_joiner-2ea44f?style=flat" alt="Open to work" />
+  <a href="https://github.com/Patel-world"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=560&lines=Full-stack+%26+Mobile+Software+Engineer;React+Native+%C2%B7+Node.js+%C2%B7+Python;Shipping+production+GenAI+features;Contributing+to+Rust+open+source;Open+to+work+%E2%80%94+immediate+joiner" alt="Typing intro" /></a>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/pankaj-kumar-verma-428a8a202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:patel.dp2024@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open_to_work-Immediate_joiner-2ea44f?style=for-the-badge" alt="Open to work" />
+  <img src="https://komarev.com/ghpvc/?username=Patel-world&style=for-the-badge&color=A855F7&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
 
-### About me
+### 👨‍💻 About me
 
 - 💼 ~4 years at **Better Software** shipping **8 client products** end to end (web, mobile, API) with **390+ merged PRs**
 - 🤖 Built production **GenAI**: a ReAct agent with Langfuse, semantic search on OpenAI embeddings + MongoDB Atlas Vector Search, LLM job-match scoring and Gemini video analysis
@@ -35,7 +41,7 @@
 
 <sub>✅ merged · More in review: a battery plugin example and a Windows path fix for Nilk, and a README for RustJX's hybrid example.</sub>
 
-### Tech I reach for
+### 🛠️ Tech I reach for
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,py,rust,kotlin,swift,cpp,react,nextjs,astro,tailwind,nodejs,express,fastapi,flask&perline=15" alt="Languages and frameworks" />
@@ -45,7 +51,7 @@
 
 <sub>Also: React Native · Expo · BullMQ · Celery · OpenAI · Gemini · RAG · Langfuse · Stripe · Twilio · WhatsApp Cloud API</sub>
 
-### My open-source projects
+### 📦 My open-source projects
 
 <p>
   <a href="https://github.com/Patel-world/react-native-durable-queue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Patel-world&repo=react-native-durable-queue&hide_border=true" alt="react-native-durable-queue" /></a>
@@ -55,7 +61,7 @@
 
 Plus upstream fixes to react-native-fast-image, react-native-video, react-native-image-picker and rollbar-react-native.
 
-### Selected work
+### 🚀 Selected work
 
 <details>
 <summary><b>Recco</b>, an AI career &amp; talent platform (mobile, web, API)</summary>
@@ -84,6 +90,16 @@ Plus upstream fixes to react-native-fast-image, react-native-video, react-native
 - **NCR Offline Nav**: offline Android navigation with Valhalla routing as a C++ TurboModule
 </details>
 
+### 📈 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Patel-world&theme=tokyonight&hide_border=true&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub streak" />
+</p>
+
 ---
 
 <sub>🎓 B.Tech CSE, BBDNIIT Lucknow (8.04 CGPA) · Triplebyte Certified Engineer · Most of my work lives in private repos, so the graph below is only part of the picture. Happy to walk through any of it.</sub>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:A855F7&height=100&section=footer" alt="" />
+</p>
